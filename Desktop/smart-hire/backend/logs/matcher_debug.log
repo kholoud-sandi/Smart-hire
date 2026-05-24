@@ -1,0 +1,58 @@
+--- 2026-01-03T17:51:56.321191 UTC FINAL EXCEPTION ---
+Traceback (most recent call last):
+  File "C:\Users\EL MAHDI\Desktop\Smart_Hire_Project\Smart_Hire_VF1\backend\matching.py", line 51, in get_score
+    response = ollama.chat(model='gemma:2b', messages=[{'role': 'user', 'content': prompt}], options={'timeout': 60})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EL MAHDI\Desktop\Smart_Hire_Project\Smart_Hire_VF1\myvenv\Lib\site-packages\ollama\_client.py", line 162, in chat
+    return self._request_stream(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EL MAHDI\Desktop\Smart_Hire_Project\Smart_Hire_VF1\myvenv\Lib\site-packages\ollama\_client.py", line 82, in _request_stream
+    return self._stream(*args, **kwargs) if stream else self._request(*args, **kwargs).json()
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EL MAHDI\Desktop\Smart_Hire_Project\Smart_Hire_VF1\myvenv\Lib\site-packages\ollama\_client.py", line 58, in _request
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError: model 'gemma:2b' not found
+
+--- 2026-01-03T17:52:12.175215 UTC FINAL EXCEPTION ---
+Traceback (most recent call last):
+  File "C:\Users\EL MAHDI\Desktop\Smart_Hire_Project\Smart_Hire_VF1\backend\matching.py", line 51, in get_score
+    response = ollama.chat(model='gemma:2b', messages=[{'role': 'user', 'content': prompt}], options={'timeout': 60})
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EL MAHDI\Desktop\Smart_Hire_Project\Smart_Hire_VF1\myvenv\Lib\site-packages\ollama\_client.py", line 162, in chat
+    return self._request_stream(
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EL MAHDI\Desktop\Smart_Hire_Project\Smart_Hire_VF1\myvenv\Lib\site-packages\ollama\_client.py", line 82, in _request_stream
+    return self._stream(*args, **kwargs) if stream else self._request(*args, **kwargs).json()
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\EL MAHDI\Desktop\Smart_Hire_Project\Smart_Hire_VF1\myvenv\Lib\site-packages\ollama\_client.py", line 58, in _request
+    raise ResponseError(e.response.text, e.response.status_code) from None
+ollama._types.ResponseError: model 'gemma:2b' not found
+
+--- 2026-01-03T17:59:13.681693 UTC attempt 1 ---
+RAW_RESPONSE:
+{'model': 'llama3.2', 'created_at': '2026-01-03T17:59:13.6801123Z', 'message': {'role': 'assistant', 'content': '{\n  "score" : 60,\n  "justification" : "Le candidat présente une bonne expérience dans le développement web, avec des projets notables tels que le système de gestion de parking et la plateforme interactive Swappifay. Cependant, les compétences techniques ne sont pas aussi élevées, avec un manque de langages de programmation modernes et de connaissances en intelligence artificielle. La formation universitaire est également limitée à une licence d\'ingénierie informatique sans précision sur le diplôme ou la date de graduation."'}, 'done': True, 'done_reason': 'stop', 'total_duration': 5281147300, 'load_duration': 2744245000, 'prompt_eval_count': 1420, 'prompt_eval_duration': 597428100, 'eval_count': 127, 'eval_duration': 1824206500}
+CONTENT_SNIPPET:
+{
+  "score" : 60,
+  "justification" : "Le candidat présente une bonne expérience dans le développement web, avec des projets notables tels que le système de gestion de parking et la plateforme interactive Swappifay. Cependant, les compétences techniques ne sont pas aussi élevées, avec un manque de langages de programmation modernes et de connaissances en intelligence artificielle. La formation universitaire est également limitée à une licence d'ingénierie informatique sans précision sur le diplôme ou la date de graduation."
+
+--- 2026-01-03T17:59:32.117504 UTC attempt 1 ---
+RAW_RESPONSE:
+{'model': 'llama3.2', 'created_at': '2026-01-03T17:59:32.1142432Z', 'message': {'role': 'assistant', 'content': '```json\n{\n  "score": 72,\n  "justification": "Le CV de Khadija Alaoui Mrani présente une bonne maîtrise des compétences techniques, notamment en développement Full-Stack et en gestion des bases de données. Cependant, il manque de détails sur les expériences professionnelles et les projets réalisés dans un contexte réel. De plus, l\'analyse de données ne semble pas être suffisamment développée, car elle n\'est que mentionnée comme compétence. Les compétences comportementales sont bien énumérées, mais il faudrait voir des exemples concrets pour les démontrer."\n}\n```'}, 'done': True, 'done_reason': 'stop', 'total_duration': 3113869000, 'load_duration': 140359600, 'prompt_eval_count': 1316, 'prompt_eval_duration': 683561500, 'eval_count': 148, 'eval_duration': 2128754300}
+CONTENT_SNIPPET:
+```json
+{
+  "score": 72,
+  "justification": "Le CV de Khadija Alaoui Mrani présente une bonne maîtrise des compétences techniques, notamment en développement Full-Stack et en gestion des bases de données. Cependant, il manque de détails sur les expériences professionnelles et les projets réalisés dans un contexte réel. De plus, l'analyse de données ne semble pas être suffisamment développée, car elle n'est que mentionnée comme compétence. Les compétences comportementales sont bien énumérées, mais il faudrait voir des exemples concrets pour les démontrer."
+}
+```
+
+--- 2026-01-03T18:03:40.286877 UTC attempt 1 ---
+RAW_RESPONSE:
+{'model': 'llama3.2', 'created_at': '2026-01-03T18:03:40.2848133Z', 'message': {'role': 'assistant', 'content': '{\n    "score": 70,\n    "justification": "Le candidat présente une expérience de développement web avec Angular, Spring Boot et Laravel. Il a également travaillé sur des projets personnels intéressants tels que un système de gestion de parking intelligent et un jeu d\'aventure 3D en Unity. Cependant, son expérience professionnelle est limitée à un stage d\'initiation et il manque une expérience réelle dans un environnement professionnel. Les compétences techniques sont bien établies mais les compétences comportementales ne sont pas suffisamment développées."\n}'}, 'done': True, 'done_reason': 'stop', 'total_duration': 2995396900, 'load_duration': 169663700, 'prompt_eval_count': 1487, 'prompt_eval_duration': 771953100, 'eval_count': 128, 'eval_duration': 1873296800}
+CONTENT_SNIPPET:
+{
+    "score": 70,
+    "justification": "Le candidat présente une expérience de développement web avec Angular, Spring Boot et Laravel. Il a également travaillé sur des projets personnels intéressants tels que un système de gestion de parking intelligent et un jeu d'aventure 3D en Unity. Cependant, son expérience professionnelle est limitée à un stage d'initiation et il manque une expérience réelle dans un environnement professionnel. Les compétences techniques sont bien établies mais les compétences comportementales ne sont pas suffisamment développées."
+}
+
